@@ -1,5 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import Icon from '../components/Icon'
 
 const HomePage = () => {
   return (
@@ -22,7 +23,7 @@ const HomePage = () => {
                 <div className="card card-custom h-100 text-center p-4 upload-area">
                   <div className="card-body d-flex flex-column justify-content-center">
                     <div className="mb-3">
-                      <span className="display-1">📁</span>
+                      <Icon name="upload" size="xl" />
                     </div>
                     <h5 className="card-title text-dark">Upload File</h5>
                     <p className="card-text text-muted">
@@ -38,7 +39,7 @@ const HomePage = () => {
                 <div className="card card-custom h-100 text-center p-4">
                   <div className="card-body d-flex flex-column justify-content-center">
                     <div className="mb-3">
-                      <span className="display-1">❓</span>
+                      <Icon name="mcq" size="xl" />
                     </div>
                     <h5 className="card-title text-dark">MCQs</h5>
                     <p className="card-text text-muted">
@@ -54,7 +55,7 @@ const HomePage = () => {
                 <div className="card card-custom h-100 text-center p-4">
                   <div className="card-body d-flex flex-column justify-content-center">
                     <div className="mb-3">
-                      <span className="display-1">📄</span>
+                      <Icon name="notes" size="xl" />
                     </div>
                     <h5 className="card-title text-dark">Notes</h5>
                     <p className="card-text text-muted">
@@ -70,7 +71,7 @@ const HomePage = () => {
                 <div className="card card-custom h-100 text-center p-4">
                   <div className="card-body d-flex flex-column justify-content-center">
                     <div className="mb-3">
-                      <span className="display-1">🃏</span>
+                      <Icon name="flashcards" size="xl" />
                     </div>
                     <h5 className="card-title text-dark">Flash Cards</h5>
                     <p className="card-text text-muted">
@@ -86,7 +87,7 @@ const HomePage = () => {
                 <div className="card card-custom h-100 text-center p-4">
                   <div className="card-body d-flex flex-column justify-content-center">
                     <div className="mb-3">
-                      <span className="display-1">🔄</span>
+                      <Icon name="revision" size="xl" />
                     </div>
                     <h5 className="card-title text-dark">Revision</h5>
                     <p className="card-text text-muted">
